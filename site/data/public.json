@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-04T15:13:52.654Z",
+ "generated": "2026-12-04T19:08:52.992Z",
  "unit": {
   "name": "United States Special Operations Command",
   "short": "USSOCOM",
@@ -11,7 +11,7 @@
  },
  "discordInvite": "https://discord.gg/ussocom",
  "stats": {
-  "members": 37,
+  "members": 36,
   "seats": 91,
   "filled": 28,
   "open": 63,
@@ -638,7 +638,7 @@
     {
      "value": "SFAS Candidate",
      "stage": "selection",
-     "count": 2
+     "count": 1
     },
     {
      "value": "SFQC Student",
